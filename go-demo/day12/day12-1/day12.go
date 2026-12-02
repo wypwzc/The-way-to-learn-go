@@ -4,8 +4,13 @@ import "fmt"
 
 func main() {
 
-	scores := []int{80, 90, 70}
-	part := scores[1:3]
-	fmt.Print(scores)
-	fmt.Print(part)
+	a, b := 60, 13
+
+	// 位运算符
+	fmt.Printf("a & b = %d\n", a&b)   // 按位与
+	fmt.Printf("a | b = %d\n", a|b)   // 按位或
+	fmt.Printf("a ^ b = %d\n", a^b)   // 按位异或
+	fmt.Printf("a &^ b = %d\n", a&^b) // 按位清除
+	fmt.Printf("a << 2 = %d\n", a<<2) // 左移
+	fmt.Printf("a >> 2 = %d\n", a>>2) // 右移
 }

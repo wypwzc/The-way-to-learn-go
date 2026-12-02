@@ -6,4 +6,5 @@ import (
 	// 使用 Itoa 将 int 转换为 string
 	//str := strconv.Itoa(num)
 	"errors" //用于创建和返回普通的错误对象。
-)
+	"math/bits" //位运算辅助
+	
