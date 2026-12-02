@@ -33,7 +33,7 @@ s3 := make([]int, 3, 5)
 s3 = append(s3, 10, 20)
 ```
 
-### 3. 映射 (Map)
+###  s := "Go运维"go
 
 Map 是键值对（Key-Value）结构。
 
